@@ -1,0 +1,22 @@
+{
+  "name": "quiz_math",
+  "version": "1.0.0",
+  "description": "Quiz Math App (Frontend + Backend combined)",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm i --prefix Backend && npm i --prefix Frontend",
+    "build:Frontend": "npm run build --prefix Frontend",
+    "start:Backend": "npm start --prefix Backend",
+    "build:all": "npm run setup && npm run build:Frontend && npm run start:Backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NQHxDev/Quiz-Math.git"
+  },
+  "author": "NQHxDev",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NQHxDev/Quiz-Math/issues"
+  },
+  "homepage": "https://github.com/NQHxDev/Quiz-Math#readme"
+}
